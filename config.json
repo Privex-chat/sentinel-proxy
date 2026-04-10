@@ -1,0 +1,5 @@
+{
+  "port": 42969,
+  "target": "https://your-server-url.com",
+  "_comment": "Change 'target' to your actual selfbot URL (e.g., https://yourapp.railway.app)"
+}
